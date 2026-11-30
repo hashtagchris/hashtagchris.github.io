@@ -1,6 +1,408 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3jzgukzks25",
+      "cid": "bafyreigzr4sjryezsuorrnlrcjvzpccstgbq6wshwyjmpotgapnhgtpliu",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-30T15:13:20.704Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreihv2mrtopirbarcy4dfz5tmvcryvy3i4rhrknimlvyr3b5tj2k77y",
+            "uri": "at://did:plc:mhuue33dsix62lcjp3zcb7b5/app.bsky.feed.post/3n3jhzvcdc223"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "This is amazing... many will die"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:mhuue33dsix62lcjp3zcb7b5/app.bsky.feed.post/3n3jhzvcdc223",
+          "cid": "bafyreihv2mrtopirbarcy4dfz5tmvcryvy3i4rhrknimlvyr3b5tj2k77y",
+          "author": {
+            "did": "did:plc:mhuue33dsix62lcjp3zcb7b5",
+            "handle": "wariotifo.bsky.social",
+            "displayName": "wariotifo",
+            "pronouns": "he/him",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:mhuue33dsix62lcjp3zcb7b5/bafkreihk2mywavq7ntrj2pol26d4dbqdb2xy77upgi2q7qk7juahovoyie",
+            "associated": {
+              "chat": {
+                "allowIncoming": "all"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [
+              {
+                "src": "did:plc:mhuue33dsix62lcjp3zcb7b5",
+                "uri": "at://did:plc:mhuue33dsix62lcjp3zcb7b5/app.bsky.actor.profile/self",
+                "cid": "bafyreie7mxa25rcpqdr75nlgxrdcjjfw3pvjmkenmfp7mcyiphmw252una",
+                "val": "!no-unauthenticated",
+                "cts": "1970-01-01T00:00:00.000Z"
+              }
+            ],
+            "createdAt": "2023-05-17T22:36:45.201Z"
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-11-30T10:01:51.642Z",
+            "embed": {
+              "$type": "app.bsky.embed.recordWithMedia",
+              "media": {
+                "$type": "app.bsky.embed.images",
+                "images": [
+                  {
+                    "alt": "Canning Rebels post:\n\n\"so I did a new thing. Grilled burgers on the grill and then dry canned them with parchment paper between them in my PC. I stress to the haters this is 100% grass fed home raised beef with almost 0 fat. They do not turn to mush. They smelled awesome and now burgers for winter.\"",
+                    "aspectRatio": {
+                      "height": 1179,
+                      "width": 1079
+                    },
+                    "image": {
+                      "$type": "blob",
+                      "ref": {
+                        "$link": "bafkreibg2worlq6jcybsq3x7bmswk4mkwummp2ucmik32i3jcvboxvydrq"
+                      },
+                      "mimeType": "image/jpeg",
+                      "size": 613908
+                    }
+                  }
+                ]
+              },
+              "record": {
+                "$type": "app.bsky.embed.record",
+                "record": {
+                  "cid": "bafyreihhgpgkrmwog6ytwgva63xli3l2gu2pimdkzzdwdzif73eolwz5tu",
+                  "uri": "at://did:plc:tm3djotsgwdkml5jn5rpubhd/app.bsky.feed.post/3n3iqdcparc2n"
+                }
+              }
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "and now burgers for winter"
+          },
+          "labels": [],
+          "likeCount": 2743,
+          "replyCount": 375,
+          "repostCount": 519,
+          "quoteCount": 530,
+          "opThreadPostIndex": 1,
+          "opThreadPostCount": 2,
+          "indexedAt": "2026-11-30T10:01:53.553Z",
+          "embeds": [
+            {
+              "media": {
+                "images": [
+                  {
+                    "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:mhuue33dsix62lcjp3zcb7b5/bafkreibg2worlq6jcybsq3x7bmswk4mkwummp2ucmik32i3jcvboxvydrq",
+                    "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:mhuue33dsix62lcjp3zcb7b5/bafkreibg2worlq6jcybsq3x7bmswk4mkwummp2ucmik32i3jcvboxvydrq",
+                    "alt": "Canning Rebels post:\n\n\"so I did a new thing. Grilled burgers on the grill and then dry canned them with parchment paper between them in my PC. I stress to the haters this is 100% grass fed home raised beef with almost 0 fat. They do not turn to mush. They smelled awesome and now burgers for winter.\"",
+                    "aspectRatio": {
+                      "height": 1179,
+                      "width": 1079
+                    }
+                  }
+                ],
+                "$type": "app.bsky.embed.images#view"
+              },
+              "record": {
+                "record": {
+                  "uri": "at://did:plc:tm3djotsgwdkml5jn5rpubhd/app.bsky.feed.post/3n3iqdcparc2n",
+                  "cid": "bafyreihhgpgkrmwog6ytwgva63xli3l2gu2pimdkzzdwdzif73eolwz5tu",
+                  "author": {
+                    "did": "did:plc:tm3djotsgwdkml5jn5rpubhd",
+                    "handle": "goldengateblond.bsky.social",
+                    "displayName": "shauna",
+                    "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tm3djotsgwdkml5jn5rpubhd/bafkreiewmpre24ppwchqupdwaivu4ztr4ddoaslaig6ykx74t5aaolgnry",
+                    "associated": {
+                      "chat": {
+                        "allowIncoming": "following"
+                      },
+                      "activitySubscription": {
+                        "allowSubscriptions": "followers"
+                      }
+                    },
+                    "viewer": {
+                      "muted": false,
+                      "mutedOnlyReposts": false,
+                      "mutedOnlyQuoteposts": false,
+                      "blockedBy": false
+                    },
+                    "labels": [],
+                    "createdAt": "2023-04-26T12:49:18.282Z"
+                  },
+                  "value": {
+                    "$type": "app.bsky.feed.post",
+                    "createdAt": "2026-11-30T02:57:37.885Z",
+                    "embed": {
+                      "$type": "app.bsky.embed.images",
+                      "images": [
+                        {
+                          "alt": "@fadeastride\nX.com\nrebel canners stress me out so bad. I just saw a woman who canned omelets and breakfast sandwiches and was blaming the Walmart jars for shattering. my sweetest angel, that was the botulism creating so much gas that the jars exploded. those jars saved your family's lives.\n2:04 PM • 11/27/26",
+                          "aspectRatio": {
+                            "height": 969,
+                            "width": 1206
+                          },
+                          "image": {
+                            "$type": "blob",
+                            "ref": {
+                              "$link": "bafkreiejjv4s42szoptaqycwztkcnttpo6pguucxpkbvzik3dxrqzz3pha"
+                            },
+                            "mimeType": "image/jpeg",
+                            "size": 348511
+                          }
+                        },
+                        {
+                          "alt": "@fadeastride\nX.com\nshe has locked her accounts unfortunately but I have screenshots\n\nfollowed by screenshots of two tweets from official_turner_tribe:\n\nthe first has an inexplicable photo of literal OMELETS in jars and this: “Canned a batch of omelettes with fried potatoes, sausage, eggs and cheese. The first trials were a success so I did a bigger batch. Hopefully they will hold Glade over while I help Lantana after she has the baby.”\n\nand the second shows a cardboard box that’s a mess of rotten eggs and glass and this: “Tragedy struck last night! I opened the canners to find broken jars and ruined food\nWord of warning 4\nif you're canning,\ndon't buy Walmart brand jars. I lost half my batch because the jars fell apart.\nWasted food and time doesn't make me happy!”",
+                          "aspectRatio": {
+                            "height": 1384,
+                            "width": 1206
+                          },
+                          "image": {
+                            "$type": "blob",
+                            "ref": {
+                              "$link": "bafkreiauh6whz74w2xnrb5uts3mg2mpqfa74vrjun6j5b6voq2lxio2are"
+                            },
+                            "mimeType": "image/jpeg",
+                            "size": 711930
+                          }
+                        }
+                      ]
+                    },
+                    "langs": [
+                      "en"
+                    ],
+                    "text": "what the. why would you. what. What. WHAT"
+                  },
+                  "labels": [],
+                  "likeCount": 6644,
+                  "replyCount": 257,
+                  "repostCount": 1012,
+                  "quoteCount": 489,
+                  "indexedAt": "2026-11-30T02:57:39.457Z",
+                  "$type": "app.bsky.embed.record#viewRecord"
+                }
+              },
+              "$type": "app.bsky.embed.recordWithMedia#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 7,
+      "replyCount": 60,
+      "repostCount": 52,
+      "likeCount": 414,
+      "quoteCount": 10,
+      "indexedAt": "2026-11-30T15:13:20.859Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 12
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3jwppuxfk23",
+      "cid": "bafyreih76rwkl4xxm5kpzfiqmtlpp23omy53fdj273nvfp7g6rgphhz5a4",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-30T14:24:36.545Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "",
+              "aspectRatio": {
+                "height": 1000,
+                "width": 800
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreia24c6jzil7qt552wucoqntloumq5ezljphefee7kurrtmbuxvvsm"
+                },
+                "mimeType": "image/jpeg",
+                "size": 774600
+              }
+            }
+          ]
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://venmo.com/u/solomon-MI.."
+              }
+            ],
+            "index": {
+              "byteEnd": 269,
+              "byteStart": 245
+            }
+          },
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://giv.li/y9kwut"
+              }
+            ],
+            "index": {
+              "byteEnd": 285,
+              "byteStart": 272
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "For the Few weeks we will be fundraising for our winter ministry projects … consider partnering with our local ministry in providing grocery gift cards for the Snowhill community \n\nConsider making a donation to do some good\n\n$InvitationAMEZ \n\nvenmo.com/u/solomon-MI...\n\ngiv.li/y9kwut"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreia24c6jzil7qt552wucoqntloumq5ezljphefee7kurrtmbuxvvsm",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreia24c6jzil7qt552wucoqntloumq5ezljphefee7kurrtmbuxvvsm",
+            "alt": "",
+            "aspectRatio": {
+              "height": 1000,
+              "width": 800
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      },
+      "bookmarkCount": 3,
+      "replyCount": 2,
+      "repostCount": 79,
+      "likeCount": 72,
+      "quoteCount": 5,
+      "indexedAt": "2026-11-30T14:24:37.764Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 14
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3jttdlu2c2n",
+      "cid": "bafyreiagzco2bp2qtowiuvui5svia5pstjr6nnxftrzavvdnmpxhtzzccm",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-11-30T13:32:56.662Z",
+        "langs": [
+          "en"
+        ],
+        "text": "Going back to work after a holiday weekend is jarring"
+      },
+      "bookmarkCount": 1,
+      "replyCount": 8,
+      "repostCount": 22,
+      "likeCount": 184,
+      "quoteCount": 8,
+      "indexedAt": "2026-11-30T13:32:57.060Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 7
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3hymrsmgk2m",
       "cid": "bafyreigdw7r3cm3asc2plv3jwqbtbm5v7cg33plw7a454nr3wbl763srqq",
       "author": {
