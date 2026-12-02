@@ -1,6 +1,150 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3oxrr54222o",
+      "cid": "bafyreie73g33azbdhbsuva722st6z5v3rbdbca22bntvsvdrfx3hkwc36i",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-02T14:26:57.409Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreianocajqsaf3q6ns2ld67xpphelitywe5spmzdennjxa5v7lbnm6y",
+            "uri": "at://did:plc:2vtbmhmrwzbqcfv4we4uxzzt/app.bsky.feed.post/3n3nfzmwl422q"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "I.... \n\nI don't think i understand words anymore"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:2vtbmhmrwzbqcfv4we4uxzzt/app.bsky.feed.post/3n3nfzmwl422q",
+          "cid": "bafyreianocajqsaf3q6ns2ld67xpphelitywe5spmzdennjxa5v7lbnm6y",
+          "author": {
+            "did": "did:plc:2vtbmhmrwzbqcfv4we4uxzzt",
+            "handle": "reichlinmelnick.bsky.social",
+            "displayName": "Aaron Reichlin-Melnick",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:2vtbmhmrwzbqcfv4we4uxzzt/bafkreiegkrp7aglu36764u6432m2hcgotmplgq5y34vsf6y5sh5txmtghq",
+            "associated": {
+              "chat": {
+                "allowIncoming": "none",
+                "allowGroupInvites": "none"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [],
+            "createdAt": "2023-07-03T20:51:17.481Z",
+            "verification": {
+              "verifications": [
+                {
+                  "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+                  "issuerDisplayName": "Bluesky",
+                  "issuerHandle": "bsky.app",
+                  "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3m5jmnes2nu25",
+                  "isValid": true,
+                  "createdAt": "2025-11-13T16:48:31.189Z"
+                }
+              ],
+              "verifiedStatus": "valid",
+              "trustedVerifierStatus": "none"
+            }
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-01T23:36:34.344Z",
+            "embed": {
+              "$type": "app.bsky.embed.external",
+              "external": {
+                "description": "The city just can’t crack an alleged organized scheme to feed wildlife gourmet nuts paid for by an ultra-wealthy couple.",
+                "thumb": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreic2ynnes4p4vrkcyv43g2de6hliidjv2dcd4vvvx2mfrt47qpr4fa"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 829830
+                },
+                "title": "As rat-boosting nut spreading continues in Lincoln Park, Chicago explores legal action",
+                "uri": "https://www.chicagotribune.com/2026/12/01/nuts-rats-lincoln-park/?share=sriwt0ulouwsb2t1ogr2"
+              }
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "This is one of the craziest stories I have ever read; a pair of right-wing billionaires paying people to spread gourmet nuts in Lincoln Park, which has sparked an explosion in the rat population."
+          },
+          "labels": [],
+          "likeCount": 1650,
+          "replyCount": 156,
+          "repostCount": 593,
+          "quoteCount": 299,
+          "indexedAt": "2026-12-01T23:36:31.855Z",
+          "embeds": [
+            {
+              "external": {
+                "uri": "https://www.chicagotribune.com/2026/12/01/nuts-rats-lincoln-park/?share=sriwt0ulouwsb2t1ogr2",
+                "title": "As rat-boosting nut spreading continues in Lincoln Park, Chicago explores legal action",
+                "description": "The city just can’t crack an alleged organized scheme to feed wildlife gourmet nuts paid for by an ultra-wealthy couple.",
+                "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:2vtbmhmrwzbqcfv4we4uxzzt/bafkreic2ynnes4p4vrkcyv43g2de6hliidjv2dcd4vvvx2mfrt47qpr4fa"
+              },
+              "$type": "app.bsky.embed.external#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 3,
+      "replyCount": 11,
+      "repostCount": 10,
+      "likeCount": 130,
+      "quoteCount": 0,
+      "indexedAt": "2026-12-02T14:26:57.556Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3kqdcm6fc25",
       "cid": "bafyreiear6lsfrlai7bp5kdniqsiofm27r2kgpckgtujavi6bdljhfcaje",
       "author": {
