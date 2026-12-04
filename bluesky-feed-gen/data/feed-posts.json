@@ -1,6 +1,202 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3umx4h6ns2x",
+      "cid": "bafyreifbgwcw64c7ikbdoebmlwfqjh7d6rasedwuhtlrjylpn6r246wtpa",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-04T20:29:04.316Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreiaj2rx3v54euicbstmaib47jbgjehjchekvisz6c4k676ffe655dq",
+            "uri": "at://did:plc:54rsw7u5cb2rko6evayfn5xp/app.bsky.feed.post/3n3umumbxqk2b"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Omg what was i going through????"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:54rsw7u5cb2rko6evayfn5xp/app.bsky.feed.post/3n3umumbxqk2b",
+          "cid": "bafyreiaj2rx3v54euicbstmaib47jbgjehjchekvisz6c4k676ffe655dq",
+          "author": {
+            "did": "did:plc:54rsw7u5cb2rko6evayfn5xp",
+            "handle": "hustle-chillson.bsky.social",
+            "displayName": "Hustle Chillson",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:54rsw7u5cb2rko6evayfn5xp/bafkreihagklr54rkfbt7kyhtxrk5dduzbtahrguqsn36ugchobda3mofgy",
+            "associated": {
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [],
+            "createdAt": "2024-11-07T21:36:49.517Z"
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-04T20:27:40.248Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1648,
+                    "width": 1080
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreidxxfnfabcguvxsracmpbg7zxtyemwjtmix2y65armmwlwfgqn674"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 423470
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "reply": {
+              "parent": {
+                "cid": "bafyreidzuk777pb2k3ptg7b4nhzl3zwjj7y5u3enobanwvidkn7oirk4oy",
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3umlzxdq22x"
+              },
+              "root": {
+                "cid": "bafyreidzuk777pb2k3ptg7b4nhzl3zwjj7y5u3enobanwvidkn7oirk4oy",
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3umlzxdq22x"
+              }
+            },
+            "text": "OK"
+          },
+          "labels": [],
+          "likeCount": 16,
+          "replyCount": 1,
+          "repostCount": 0,
+          "quoteCount": 1,
+          "indexedAt": "2026-12-04T20:27:41.959Z",
+          "embeds": [
+            {
+              "images": [
+                {
+                  "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:54rsw7u5cb2rko6evayfn5xp/bafkreidxxfnfabcguvxsracmpbg7zxtyemwjtmix2y65armmwlwfgqn674",
+                  "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:54rsw7u5cb2rko6evayfn5xp/bafkreidxxfnfabcguvxsracmpbg7zxtyemwjtmix2y65armmwlwfgqn674",
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1648,
+                    "width": 1080
+                  }
+                }
+              ],
+              "$type": "app.bsky.embed.images#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 0,
+      "replyCount": 11,
+      "repostCount": 1,
+      "likeCount": 57,
+      "quoteCount": 4,
+      "indexedAt": "2026-12-04T20:29:04.455Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3ufpndzjc2r",
+      "cid": "bafyreier4fmcyckf2xyaadaogbmr5zdnyt7a3nnv6wfaqrbbwnpgyunql4",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-04T18:19:37.410Z",
+        "langs": [
+          "en"
+        ],
+        "text": "“All i gotta do is send you a picture of smothered pork chops and you want me”\n\nCorrect!\n\nEYE AM A SIMPLE MAN"
+      },
+      "bookmarkCount": 1,
+      "replyCount": 3,
+      "repostCount": 3,
+      "likeCount": 79,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-04T18:19:37.756Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 6
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n3qb64pepc2a",
       "cid": "bafyreifqywii2mwz7x7v35demnfu4tb77xnj4x7m2ioymsixix4yldlqy4",
       "author": {
