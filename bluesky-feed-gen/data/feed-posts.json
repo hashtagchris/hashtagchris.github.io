@@ -1,6 +1,278 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4gb35aze22g",
+      "cid": "bafyreiezb3hyh3t3tep6wfgiz75nrf6sb3lrw2yusuvqf63roe2k4v3v5i",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-11T20:44:29.768Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreickn2wd2a7ebjdilrjz4qoahrj4q2cnsah7np6i32diajnpzzkbce",
+            "uri": "at://did:plc:gtqh2ownynv33pregjvho3n3/app.bsky.feed.post/3n4fxeucq5c27"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Against me?????????"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:gtqh2ownynv33pregjvho3n3/app.bsky.feed.post/3n4fxeucq5c27",
+          "cid": "bafyreickn2wd2a7ebjdilrjz4qoahrj4q2cnsah7np6i32diajnpzzkbce",
+          "author": {
+            "did": "did:plc:gtqh2ownynv33pregjvho3n3",
+            "handle": "pixiethinkss.bsky.social",
+            "displayName": "Pixie Thinks🧚🏽‍♀️",
+            "pronouns": "she/her",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:gtqh2ownynv33pregjvho3n3/bafkreieiyeiod3d6uezwigv2om7xmjejghvp6nta2ysrjmcegsqokqjcxm",
+            "associated": {
+              "chat": {
+                "allowIncoming": "all"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [],
+            "createdAt": "2024-11-14T04:32:36.316Z"
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-11T17:50:58.514Z",
+            "embed": {
+              "$type": "app.bsky.embed.record",
+              "record": {
+                "cid": "bafyreifriboz7ghym3srqkkzphtllrcg5x3hpqgcxacz7qpt24e7h3tmga",
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4fwnaowac25"
+              }
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "\"Diiieeco\" is madness 🤣🤣🤣"
+          },
+          "labels": [],
+          "likeCount": 3,
+          "replyCount": 1,
+          "repostCount": 0,
+          "quoteCount": 1,
+          "opThreadPostIndex": 1,
+          "opThreadPostCount": 2,
+          "indexedAt": "2026-12-11T17:50:59.257Z",
+          "embeds": [
+            {
+              "record": {
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4fwnaowac25",
+                "cid": "bafyreifriboz7ghym3srqkkzphtllrcg5x3hpqgcxacz7qpt24e7h3tmga",
+                "author": {
+                  "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+                  "handle": "solomonrmissouri.com",
+                  "displayName": "Solomon",
+                  "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+                  "associated": {
+                    "chat": {
+                      "allowIncoming": "none"
+                    },
+                    "activitySubscription": {
+                      "allowSubscriptions": "followers"
+                    }
+                  },
+                  "viewer": {
+                    "muted": false,
+                    "mutedOnlyReposts": false,
+                    "mutedOnlyQuoteposts": false,
+                    "blockedBy": false,
+                    "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+                  },
+                  "labels": [],
+                  "createdAt": "2023-04-23T21:41:12.949Z"
+                },
+                "value": {
+                  "$type": "app.bsky.feed.post",
+                  "createdAt": "2026-12-11T17:37:46.190Z",
+                  "embed": {
+                    "$type": "app.bsky.embed.video",
+                    "aspectRatio": {
+                      "height": 1920,
+                      "width": 1080
+                    },
+                    "presentation": "default",
+                    "video": {
+                      "$type": "blob",
+                      "ref": {
+                        "$link": "bafkreibc7vzeh43gshojgwisdpeglda2snvmtanenjox43afye53dsmwmm"
+                      },
+                      "mimeType": "video/mp4",
+                      "size": 21602706
+                    }
+                  },
+                  "langs": [
+                    "en"
+                  ],
+                  "reply": {
+                    "parent": {
+                      "cid": "bafyreiej3ug2utlgtsocc7sfixk6lyeskwbvkjfkl6l6g3d3lcc3wnqvha",
+                      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4fwhyxfik25"
+                    },
+                    "root": {
+                      "cid": "bafyreighvq6n7frm3bsqqgdkbwc56g5lfckyxcyx3537asi65ecgggk4qe",
+                      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4fwgzwyns25"
+                    }
+                  },
+                  "text": ""
+                },
+                "labels": [],
+                "likeCount": 35,
+                "replyCount": 6,
+                "repostCount": 1,
+                "quoteCount": 3,
+                "opThreadPostIndex": 4,
+                "opThreadPostCount": 7,
+                "indexedAt": "2026-12-11T17:37:47.557Z",
+                "$type": "app.bsky.embed.record#viewRecord"
+              },
+              "$type": "app.bsky.embed.record#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 0,
+      "replyCount": 1,
+      "repostCount": 0,
+      "likeCount": 10,
+      "quoteCount": 0,
+      "indexedAt": "2026-12-11T20:44:29.959Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4fwgzwyns25",
+      "cid": "bafyreighvq6n7frm3bsqqgdkbwc56g5lfckyxcyx3537asi65ecgggk4qe",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-11T17:34:17.784Z",
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "alt": "A picture of Diet Coke",
+              "aspectRatio": {
+                "height": 4000,
+                "width": 3000
+              },
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiguowr3k7um5reatawtnbi2zk7ah36lcjgtwt6jgcrbhnrco7r3ri"
+                },
+                "mimeType": "image/jpeg",
+                "size": 1997249
+              }
+            }
+          ]
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "THIS RIGHT HERE????"
+      },
+      "embed": {
+        "images": [
+          {
+            "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreiguowr3k7um5reatawtnbi2zk7ah36lcjgtwt6jgcrbhnrco7r3ri",
+            "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreiguowr3k7um5reatawtnbi2zk7ah36lcjgtwt6jgcrbhnrco7r3ri",
+            "alt": "A picture of Diet Coke",
+            "aspectRatio": {
+              "height": 4000,
+              "width": 3000
+            }
+          }
+        ],
+        "$type": "app.bsky.embed.images#view"
+      },
+      "bookmarkCount": 2,
+      "replyCount": 12,
+      "repostCount": 5,
+      "likeCount": 79,
+      "quoteCount": 6,
+      "indexedAt": "2026-12-11T17:34:20.255Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 7
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4ebtwur5s2t",
       "cid": "bafyreihhyjsy7ymeaxjkrydt2sytakpj5mxjwjwuxstdm6ovxs2shknvzu",
       "author": {
