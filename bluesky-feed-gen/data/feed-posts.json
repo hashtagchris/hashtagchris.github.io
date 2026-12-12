@@ -1,6 +1,133 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4irqzikh22l",
+      "cid": "bafyreiaiawan36c5s75iuxo44ec6k6bbhpdflzadeuv2pukgrzcteizxze",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T20:48:23.364Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "ALT: Watch This, Look At Me",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreicocko7ea6zpnzt5tdffmj5hstd77sdaaxqpdi65d3a2kgcp7g3r4"
+              },
+              "mimeType": "image/jpeg",
+              "size": 43380
+            },
+            "title": "Watch This, Look At Me",
+            "uri": "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/1f/f3/UI4KSCaG.gif?hh=331&ww=498&mp4=F2jHOIA18aEEkTae&webm=VYIOGkKNuBWaSlwNL"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Bubba let me tell you something…\n\nWhen i get comfortable with you in friendship… \n\nLet me show you something"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://static.klipy.com/ii/d7aec6f6f171607374b2065c836f92f4/1f/f3/UI4KSCaG.gif?hh=331&ww=498&mp4=F2jHOIA18aEEkTae&webm=VYIOGkKNuBWaSlwNL",
+          "title": "Watch This, Look At Me",
+          "description": "ALT: Watch This, Look At Me",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreicocko7ea6zpnzt5tdffmj5hstd77sdaaxqpdi65d3a2kgcp7g3r4"
+        },
+        "$type": "app.bsky.embed.external#view"
+      },
+      "bookmarkCount": 0,
+      "replyCount": 2,
+      "repostCount": 2,
+      "likeCount": 35,
+      "quoteCount": 3,
+      "indexedAt": "2026-12-12T20:48:24.257Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 10
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4ifxc4dwk2h",
+      "cid": "bafyreidoib7mxn3viltv2cng74ly7fcnvgsx5ul6wxxfzd4kn5a4gor6gm",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T17:17:08.825Z",
+        "langs": [
+          "en"
+        ],
+        "text": "“Meet me on sugarcreek”\n\nThat lady told me “sir you are in the hood”"
+      },
+      "bookmarkCount": 1,
+      "replyCount": 3,
+      "repostCount": 0,
+      "likeCount": 28,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-12T17:17:09.158Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 7
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4gnzapkmc2d",
       "cid": "bafyreifhz5l7xvtjnzo7lwwmc7imjg53woowosf2e4z3oajvjcdsqvbje4",
       "author": {
