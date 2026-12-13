@@ -1,6 +1,160 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4j3zkb6mk2l",
+      "cid": "bafyreigmgiurswlzxmxgrrcahpllixyzmawhzo4nicrvheofcrbrmzlada",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-12T23:52:06.803Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreigb7vnfmjxbwwl2z6wsa5dry7z7mxaagvscliucsk7cetre3m5esy",
+            "uri": "at://did:plc:tgw3d4hvw3x5ijrxax7lg26u/app.bsky.feed.post/3n4imem4aos2l"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Cut this clown 💩 out"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:tgw3d4hvw3x5ijrxax7lg26u/app.bsky.feed.post/3n4imem4aos2l",
+          "cid": "bafyreigb7vnfmjxbwwl2z6wsa5dry7z7mxaagvscliucsk7cetre3m5esy",
+          "author": {
+            "did": "did:plc:tgw3d4hvw3x5ijrxax7lg26u",
+            "handle": "nkalamb.bsky.social",
+            "displayName": "Nathan Kalman-Lamb",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:tgw3d4hvw3x5ijrxax7lg26u/bafkreieehevim37grph6hsf7frptltmxz7efqiran7vfaesaid3lrrtaby",
+            "associated": {
+              "chat": {
+                "allowIncoming": "following"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [],
+            "createdAt": "2023-05-27T01:30:47.956Z",
+            "verification": {
+              "verifications": [
+                {
+                  "issuer": "did:plc:z72i7hdynmk6r22z27h6tvur",
+                  "issuerDisplayName": "Bluesky",
+                  "issuerHandle": "bsky.app",
+                  "uri": "at://did:plc:z72i7hdynmk6r22z27h6tvur/app.bsky.graph.verification/3mbjdyy4buk2k",
+                  "isValid": true,
+                  "createdAt": "2026-01-03T11:54:43.482Z"
+                }
+              ],
+              "verifiedStatus": "valid",
+              "trustedVerifierStatus": "none"
+            }
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-12T19:11:57.962Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "Nick Saban on GameDay:\n\n“The academics is the problem. So academics has to be changed. If they change the calendar of the portal to February 1, then you can say ‘Okay, everybody got a chance to play, coach has to finish the season, but then school starts in the middle of January. So there’s got to be an academic compromise made there as well.’”",
+                  "aspectRatio": {
+                    "height": 1049,
+                    "width": 1242
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreia5huwqqoy7ej5gilfq3u56mu2hidnbevxwnqyvrqc52bwhhqybfu"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 555910
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "Nick Saban wants the entire calendar of higher education to change to accommodate football coaches who want to coach in the playoffs before they take a new and more lucrative job.\n\nActually."
+          },
+          "labels": [],
+          "likeCount": 538,
+          "replyCount": 59,
+          "repostCount": 131,
+          "quoteCount": 139,
+          "opThreadPostIndex": 1,
+          "opThreadPostCount": 2,
+          "indexedAt": "2026-12-12T19:11:59.354Z",
+          "embeds": [
+            {
+              "images": [
+                {
+                  "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:tgw3d4hvw3x5ijrxax7lg26u/bafkreia5huwqqoy7ej5gilfq3u56mu2hidnbevxwnqyvrqc52bwhhqybfu",
+                  "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:tgw3d4hvw3x5ijrxax7lg26u/bafkreia5huwqqoy7ej5gilfq3u56mu2hidnbevxwnqyvrqc52bwhhqybfu",
+                  "alt": "Nick Saban on GameDay:\n\n“The academics is the problem. So academics has to be changed. If they change the calendar of the portal to February 1, then you can say ‘Okay, everybody got a chance to play, coach has to finish the season, but then school starts in the middle of January. So there’s got to be an academic compromise made there as well.’”",
+                  "aspectRatio": {
+                    "height": 1049,
+                    "width": 1242
+                  }
+                }
+              ],
+              "$type": "app.bsky.embed.images#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 1,
+      "replyCount": 5,
+      "repostCount": 6,
+      "likeCount": 107,
+      "quoteCount": 0,
+      "indexedAt": "2026-12-12T23:52:07.155Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4irqzikh22l",
       "cid": "bafyreiaiawan36c5s75iuxo44ec6k6bbhpdflzadeuv2pukgrzcteizxze",
       "author": {
