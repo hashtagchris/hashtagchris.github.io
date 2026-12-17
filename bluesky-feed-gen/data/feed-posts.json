@@ -1,6 +1,97 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4teuor45k2x",
+      "cid": "bafyreihgihjpqkds3bk73yntokdeighen2me6fjh3xxwcbpxx55tjjxx5i",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-17T01:57:04.807Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "A warrant has been issued for Jacob Robert Deady after Tuscaloosa police said he falsely reported being stabbed at the Riverwalk on the University of Alabama campus. The crime carries a harsher punish...",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreicz2x3s2qdo4eajlnkzppzewxp3phrfq7vyvbgqjllj3prs5jtr4e"
+              },
+              "mimeType": "image/jpeg",
+              "size": 292604
+            },
+            "title": "Alabama mayor who led Carlee Russell search reacts to false Tuscaloosa stabbing report",
+            "uri": "https://www.wvtm13.com/article/tuscaloosa-stabbing-swatting-warrant-carlee-russell-derzis/74715070"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.wvtm13.com/article/tuscaloosa-stabbing-swatting-warrant-carlee-russell-derzis/74715070"
+              }
+            ],
+            "index": {
+              "byteEnd": 30,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "www.wvtm13.com/article/tusc... I’m"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.wvtm13.com/article/tuscaloosa-stabbing-swatting-warrant-carlee-russell-derzis/74715070",
+          "title": "Alabama mayor who led Carlee Russell search reacts to false Tuscaloosa stabbing report",
+          "description": "A warrant has been issued for Jacob Robert Deady after Tuscaloosa police said he falsely reported being stabbed at the Riverwalk on the University of Alabama campus. The crime carries a harsher punish...",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreicz2x3s2qdo4eajlnkzppzewxp3phrfq7vyvbgqjllj3prs5jtr4e"
+        },
+        "$type": "app.bsky.embed.external#view"
+      },
+      "bookmarkCount": 3,
+      "replyCount": 3,
+      "repostCount": 8,
+      "likeCount": 36,
+      "quoteCount": 3,
+      "indexedAt": "2026-12-17T01:57:05.856Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 17
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4sdnbdtzs2n",
       "cid": "bafyreibszshqjcrjgygrgmnnt6l7mjxk2bi6wutx7nu3cik7kuq7ffltue",
       "author": {
