@@ -1,6 +1,97 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4szkj3iys2e",
+      "cid": "bafyreieti4dfczs7i2zbawqqhddvdavi5n353rygbuwxipnr4uolgpfbda",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-16T22:34:32.150Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "A woman reached a $400,000 settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk.",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreicr4bpte657tsiqlnl6y4nypjns6rmlkdvkn3ynioltm5x56nbo7m"
+              },
+              "mimeType": "image/jpeg",
+              "size": 250556
+            },
+            "title": "Tennessee woman fired by the state over her Charlie Kirk posts reaches $400,000 settlement",
+            "uri": "https://www.wdsu.com/article/woman-settlement-over-charlie-kirk-post-firing/74724486"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.wdsu.com/article/woman-settlement-over-charlie-kirk-post-firing/74724486"
+              }
+            ],
+            "index": {
+              "byteEnd": 81,
+              "byteStart": 53
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "Charlie’s final gift… early retirement for many\n\nwww.wdsu.com/article/woma..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.wdsu.com/article/woman-settlement-over-charlie-kirk-post-firing/74724486",
+          "title": "Tennessee woman fired by the state over her Charlie Kirk posts reaches $400,000 settlement",
+          "description": "A woman reached a $400,000 settlement with Tennessee officials after she was fired over her social media posts about Charlie Kirk.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreicr4bpte657tsiqlnl6y4nypjns6rmlkdvkn3ynioltm5x56nbo7m"
+        },
+        "$type": "app.bsky.embed.external#view"
+      },
+      "bookmarkCount": 5,
+      "replyCount": 6,
+      "repostCount": 38,
+      "likeCount": 275,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-16T22:34:33.160Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4teuor45k2x",
       "cid": "bafyreihgihjpqkds3bk73yntokdeighen2me6fjh3xxwcbpxx55tjjxx5i",
       "author": {
