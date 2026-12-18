@@ -1,6 +1,58 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4xfkjlehk2d",
+      "cid": "bafyreicoguyf6m3li3jvvgj4o47s5zpagij2wjqk3m6zbamijycg55lj34",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-18T16:19:56.527Z",
+        "langs": [
+          "en"
+        ],
+        "text": "\"I don't give to churches\" \n\nI completely understand ... think of it this way\n\nyou giving me money is a sustained investment in unhinged do gooders!"
+      },
+      "bookmarkCount": 0,
+      "replyCount": 5,
+      "repostCount": 8,
+      "likeCount": 78,
+      "quoteCount": 3,
+      "indexedAt": "2026-12-18T16:19:56.659Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 6
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4vpz4eias2x",
       "cid": "bafyreibvnwoybr6esfu74hx6dq4pad47bl4efg4b2wbzwfs3agi2on34km",
       "author": {
