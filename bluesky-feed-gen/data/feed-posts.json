@@ -1,6 +1,149 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4vpz4eias2x",
+      "cid": "bafyreibvnwoybr6esfu74hx6dq4pad47bl4efg4b2wbzwfs3agi2on34km",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-18T00:21:43.927Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "Salus Worldwide’s Homeland Security contract—now under investigation—included money to buy Kristi Noem’s plane.",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreifg7kk67ggey2t2r7plrzmdukfnikqwvazgti7pal5rtf7kkk2oky"
+              },
+              "mimeType": "image/jpeg",
+              "size": 453222
+            },
+            "title": "They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.",
+            "uri": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?st=5HhWmY"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?st=5HhWmY"
+              }
+            ],
+            "index": {
+              "byteEnd": 27,
+              "byteStart": 0
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "www.wsj.com/politics/pol..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.wsj.com/politics/policy/dhs-self-deport-contract-salus-55bcbb70?st=5HhWmY",
+          "title": "They Promised to Get a Million Migrants to Self-Deport. It Was a $1.4 Billion Bust.",
+          "description": "Salus Worldwide’s Homeland Security contract—now under investigation—included money to buy Kristi Noem’s plane.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreifg7kk67ggey2t2r7plrzmdukfnikqwvazgti7pal5rtf7kkk2oky"
+        },
+        "$type": "app.bsky.embed.external#view"
+      },
+      "bookmarkCount": 10,
+      "replyCount": 3,
+      "repostCount": 59,
+      "likeCount": 140,
+      "quoteCount": 6,
+      "indexedAt": "2026-12-18T00:21:44.756Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4vjd5mhyc2x",
+      "cid": "bafyreifhipuboixr6yd37zyqf3lzk32gp2c72nwhn5cnxkq5gutveyyyou",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-17T22:22:04.588Z",
+        "langs": [
+          "en"
+        ],
+        "text": "When y’all was working from home those houses were CLEAN!!!!"
+      },
+      "bookmarkCount": 1,
+      "replyCount": 7,
+      "repostCount": 1,
+      "likeCount": 69,
+      "quoteCount": 3,
+      "indexedAt": "2026-12-17T22:22:04.858Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 8
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4szkj3iys2e",
       "cid": "bafyreieti4dfczs7i2zbawqqhddvdavi5n353rygbuwxipnr4uolgpfbda",
       "author": {
