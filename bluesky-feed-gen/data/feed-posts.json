@@ -1,6 +1,97 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n52pzrdg522p",
+      "cid": "bafyreiggexnva3zqjqjnewkhvwi7njdhjxsqqaawwd5rg3dl2jbf7ujupq",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-20T00:05:24.605Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "After a decade of Instagram scripts and emotional validation, parents are realizing they overcorrected—and the pendulum is swinging back.",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreigw454pd5cdrs77qderl7ebde6xgqjgcedzzceiqtretdebid5xuq"
+              },
+              "mimeType": "image/jpeg",
+              "size": 718267
+            },
+            "title": "Essay | The Gentle Parenting Backlash Has Arrived",
+            "uri": "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?st=VEoAyH"
+          }
+        },
+        "facets": [
+          {
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?st=VEoAyH"
+              }
+            ],
+            "index": {
+              "byteEnd": 164,
+              "byteStart": 137
+            }
+          }
+        ],
+        "langs": [
+          "en"
+        ],
+        "text": "Who said gentle parenting involved not getting that lesson???\n\nAll we said is don’t belittle the kid\n\nYou still gotta get that lesson\n\nwww.wsj.com/lifestyle/re..."
+      },
+      "embed": {
+        "external": {
+          "uri": "https://www.wsj.com/lifestyle/relationships/gentle-parenting-backlash-discipline-b8f097fc?st=VEoAyH",
+          "title": "Essay | The Gentle Parenting Backlash Has Arrived",
+          "description": "After a decade of Instagram scripts and emotional validation, parents are realizing they overcorrected—and the pendulum is swinging back.",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreigw454pd5cdrs77qderl7ebde6xgqjgcedzzceiqtretdebid5xuq"
+        },
+        "$type": "app.bsky.embed.external#view"
+      },
+      "bookmarkCount": 2,
+      "replyCount": 10,
+      "repostCount": 12,
+      "likeCount": 140,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-20T00:05:26.454Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 6
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n4ydpuails2r",
       "cid": "bafyreibgjwg5k2mexrd2fqtbfmv2s6vsiydf4xszcxnm2hbez7f4tyjkka",
       "author": {
