@@ -1,6 +1,178 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5by372mac2d",
+      "cid": "bafyreihaltg7eexvevgrutaalkbfkey5crqu6gdhd4vlasq5ndki5aylce",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-22T21:18:00.653Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreienmcuwk7pxrtswngsfqoidzrtgbdfz67ntu5qfchfbtct7ur4ifu",
+            "uri": "at://did:plc:7qjburwxcbfrw7rs7hhqcndn/app.bsky.feed.post/3n5bxwkyg622d"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "I’m telling y’all this could work"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:7qjburwxcbfrw7rs7hhqcndn/app.bsky.feed.post/3n5bxwkyg622d",
+          "cid": "bafyreienmcuwk7pxrtswngsfqoidzrtgbdfz67ntu5qfchfbtct7ur4ifu",
+          "author": {
+            "did": "did:plc:7qjburwxcbfrw7rs7hhqcndn",
+            "handle": "kacienr.bsky.social",
+            "displayName": "Kacie",
+            "pronouns": "she/her",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:7qjburwxcbfrw7rs7hhqcndn/bafkreiflwxqsgjr6cg5usk7q5thcilqytaawwel2vjuhfm4r4bscngsb2e",
+            "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:7qjburwxcbfrw7rs7hhqcndn/bafkreid4mkncbbeeyq4uf6kmafkisdvoktdk4wfkm7at6orpooxrzthtua",
+            "associated": {
+              "chat": {
+                "allowIncoming": "following"
+              },
+              "activitySubscription": {
+                "allowSubscriptions": "mutuals"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [],
+            "createdAt": "2023-07-07T16:06:49.894Z"
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-22T21:15:25.391Z",
+            "embed": {
+              "$type": "app.bsky.embed.record",
+              "record": {
+                "cid": "bafyreibnutgfct6zbskef66vcx27d3oyime2v4tedhxj332so4k6oj7sfm",
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5bvutzcsk2d"
+              }
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "I just needed a dish brush! why is Pastor Solomon reading me for filth like this?"
+          },
+          "labels": [],
+          "likeCount": 11,
+          "replyCount": 0,
+          "repostCount": 0,
+          "quoteCount": 1,
+          "indexedAt": "2026-12-22T21:15:25.654Z",
+          "embeds": [
+            {
+              "record": {
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5bvutzcsk2d",
+                "cid": "bafyreibnutgfct6zbskef66vcx27d3oyime2v4tedhxj332so4k6oj7sfm",
+                "author": {
+                  "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+                  "handle": "solomonrmissouri.com",
+                  "displayName": "Solomon",
+                  "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+                  "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+                  "associated": {
+                    "chat": {
+                      "allowIncoming": "none"
+                    },
+                    "activitySubscription": {
+                      "allowSubscriptions": "followers"
+                    }
+                  },
+                  "viewer": {
+                    "muted": false,
+                    "mutedOnlyReposts": false,
+                    "mutedOnlyQuoteposts": false,
+                    "blockedBy": false,
+                    "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+                  },
+                  "labels": [],
+                  "createdAt": "2023-04-23T21:41:12.949Z"
+                },
+                "value": {
+                  "$type": "app.bsky.feed.post",
+                  "createdAt": "2026-12-22T20:38:40.266Z",
+                  "langs": [
+                    "en"
+                  ],
+                  "reply": {
+                    "parent": {
+                      "cid": "bafyreibn4wiqoepvpqynm5yy6paxr3ol54g4vjhq3xxkedos77vwitswxy",
+                      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5bvrxwylc2d"
+                    },
+                    "root": {
+                      "cid": "bafyreibn4wiqoepvpqynm5yy6paxr3ol54g4vjhq3xxkedos77vwitswxy",
+                      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5bvrxwylc2d"
+                    }
+                  },
+                  "text": "Cause the people who be down to that IKEA shopping with the intention to make a home\n\nI think we need to create a monthly mixer down to the IKEA"
+                },
+                "labels": [],
+                "likeCount": 111,
+                "replyCount": 3,
+                "repostCount": 7,
+                "quoteCount": 5,
+                "opThreadPostIndex": 2,
+                "opThreadPostCount": 7,
+                "indexedAt": "2026-12-22T20:38:40.654Z",
+                "$type": "app.bsky.embed.record#viewRecord"
+              },
+              "$type": "app.bsky.embed.record#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 0,
+      "replyCount": 3,
+      "repostCount": 0,
+      "likeCount": 33,
+      "quoteCount": 0,
+      "indexedAt": "2026-12-22T21:18:00.955Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 6
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5bvrxwylc2d",
       "cid": "bafyreibn4wiqoepvpqynm5yy6paxr3ol54g4vjhq3xxkedos77vwitswxy",
       "author": {
