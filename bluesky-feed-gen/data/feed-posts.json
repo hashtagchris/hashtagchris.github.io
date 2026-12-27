@@ -1,6 +1,394 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5mjmglyss2k",
+      "cid": "bafyreifsjtkz7yhxtff5xpesipztmnbeklag25vdohtmaakyi4ys35guj4",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T01:58:29.982Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreibssgjg4lzy26onkjmqzwqebgy6rzuztxhnychfxh7msejowl6xjy",
+            "uri": "at://did:plc:x7yzqlku44oxny5rr4dlkx3p/app.bsky.feed.post/3n5mjjpmpf222"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Paige let that heavy armed girl get back to the streets\n\nOh no bby"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:x7yzqlku44oxny5rr4dlkx3p/app.bsky.feed.post/3n5mjjpmpf222",
+          "cid": "bafyreibssgjg4lzy26onkjmqzwqebgy6rzuztxhnychfxh7msejowl6xjy",
+          "author": {
+            "did": "did:plc:x7yzqlku44oxny5rr4dlkx3p",
+            "handle": "marsxstars.blacksky.app",
+            "displayName": "Ms. Me",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:x7yzqlku44oxny5rr4dlkx3p/bafkreihk3w6vuw37ljb4ogjn3xjhi2uwiv7zysvjyrpwewa7vace6ileza",
+            "associated": {
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [],
+            "createdAt": "2024-06-10T01:37:12.122Z"
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-27T01:56:58.780Z",
+            "embed": {
+              "$type": "app.bsky.embed.record",
+              "record": {
+                "cid": "bafyreicnetngauw4nlivcgoiv3rf2ziv6xdn6nng3shfyzn7zwbtclsaba",
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5miv3g6kk2k"
+              }
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "Cooper, Dirk, Tom, and Paige:"
+          },
+          "labels": [],
+          "likeCount": 4,
+          "replyCount": 0,
+          "repostCount": 0,
+          "quoteCount": 1,
+          "indexedAt": "2026-12-27T01:56:59.214Z",
+          "embeds": [
+            {
+              "record": {
+                "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5miv3g6kk2k",
+                "cid": "bafyreicnetngauw4nlivcgoiv3rf2ziv6xdn6nng3shfyzn7zwbtclsaba",
+                "author": {
+                  "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+                  "handle": "solomonrmissouri.com",
+                  "displayName": "Solomon",
+                  "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+                  "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+                  "associated": {
+                    "chat": {
+                      "allowIncoming": "none"
+                    },
+                    "activitySubscription": {
+                      "allowSubscriptions": "followers"
+                    }
+                  },
+                  "viewer": {
+                    "muted": false,
+                    "mutedOnlyReposts": false,
+                    "mutedOnlyQuoteposts": false,
+                    "blockedBy": false,
+                    "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+                  },
+                  "labels": [],
+                  "createdAt": "2023-04-23T21:41:12.949Z"
+                },
+                "value": {
+                  "$type": "app.bsky.feed.post",
+                  "createdAt": "2026-12-27T01:45:26.507Z",
+                  "langs": [
+                    "en"
+                  ],
+                  "reply": {
+                    "parent": {
+                      "cid": "bafyreih7nir7luugyklk5iolwujfedasrfymtgmbofjryhdjkcefdlouwi",
+                      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5mimgqdcs2k"
+                    },
+                    "root": {
+                      "cid": "bafyreibekszucixei63b3aqw3crwbdzhohy7i4vccbgkk5ml5lkv2kps4i",
+                      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5mifeut222k"
+                    }
+                  },
+                  "text": "Baby he seen that highly educated leggy lady and said… NBA\n\nNOT for\nBROTHERS\nALONE"
+                },
+                "labels": [],
+                "likeCount": 61,
+                "replyCount": 3,
+                "repostCount": 5,
+                "quoteCount": 2,
+                "opThreadPostIndex": 3,
+                "opThreadPostCount": 6,
+                "indexedAt": "2026-12-27T01:45:27.330Z",
+                "$type": "app.bsky.embed.record#viewRecord"
+              },
+              "$type": "app.bsky.embed.record#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 0,
+      "replyCount": 3,
+      "repostCount": 1,
+      "likeCount": 21,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-27T01:58:30.120Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 10
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5mifeut222k",
+      "cid": "bafyreibekszucixei63b3aqw3crwbdzhohy7i4vccbgkk5ml5lkv2kps4i",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T01:36:39.552Z",
+        "langs": [
+          "en"
+        ],
+        "text": "Cooper Flag saw that pretty tall glass of water Arianna Roberson… and said there is nothing like this in Maine \n\n“I’m finna start doing TikToks and being hostile in the comments"
+      },
+      "bookmarkCount": 3,
+      "replyCount": 5,
+      "repostCount": 13,
+      "likeCount": 94,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-27T01:36:39.819Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 6
+  },
+  {
+    "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5m5ed2bis2n",
+      "cid": "bafyreidfj7paiyllsox2x6ievempi4rqrqfb2pxzdj5rumpznqe36lb4fa",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-26T22:19:12.919Z",
+        "embed": {
+          "$type": "app.bsky.embed.record",
+          "record": {
+            "cid": "bafyreicjsyd6w3kzt5seig7evov37uhwkifxijkmgq47zivifm6jcejo5a",
+            "uri": "at://did:plc:u7jfs76umutldb6mlqyobpdh/app.bsky.feed.post/3n5iu5qkzos24"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Okay I’m caught up"
+      },
+      "embed": {
+        "record": {
+          "uri": "at://did:plc:u7jfs76umutldb6mlqyobpdh/app.bsky.feed.post/3n5iu5qkzos24",
+          "cid": "bafyreicjsyd6w3kzt5seig7evov37uhwkifxijkmgq47zivifm6jcejo5a",
+          "author": {
+            "did": "did:plc:u7jfs76umutldb6mlqyobpdh",
+            "handle": "inchargeofthegirls.bsky.social",
+            "displayName": "AmeriKraut",
+            "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:u7jfs76umutldb6mlqyobpdh/bafkreidhbxy5g63dgusqlagewktua4f5do6iq4jbssaxqawhjapahgiusi",
+            "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:u7jfs76umutldb6mlqyobpdh/bafkreicikvm6xpnaso55vr4bbjfpfunzij3mnvn4deefu6ndhm4fuz6j64",
+            "associated": {
+              "activitySubscription": {
+                "allowSubscriptions": "followers"
+              }
+            },
+            "viewer": {
+              "muted": false,
+              "mutedOnlyReposts": false,
+              "mutedOnlyQuoteposts": false,
+              "blockedBy": false
+            },
+            "labels": [
+              {
+                "src": "did:plc:u7jfs76umutldb6mlqyobpdh",
+                "uri": "at://did:plc:u7jfs76umutldb6mlqyobpdh/app.bsky.actor.profile/self",
+                "cid": "bafyreigbovx5fv3ykocbrtz3ym4jyt6gy7njcztqheuxqflpcedlr5tduu",
+                "val": "!no-unauthenticated",
+                "cts": "2024-11-11T14:35:28.057Z"
+              }
+            ],
+            "createdAt": "2024-11-11T14:35:29.722Z"
+          },
+          "value": {
+            "$type": "app.bsky.feed.post",
+            "createdAt": "2026-12-25T14:56:29.320Z",
+            "embed": {
+              "$type": "app.bsky.embed.images",
+              "images": [
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1739,
+                    "width": 1080
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreiff4fipxyq4uqgigampq23llgmjxjiljhqcyia3ol6hh5okyrojia"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 505216
+                  }
+                },
+                {
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1721,
+                    "width": 1080
+                  },
+                  "image": {
+                    "$type": "blob",
+                    "ref": {
+                      "$link": "bafkreiaqzoqovopcfgad5nohssezdchvlxsb2ln4xdjxr3qtdj2qo4sxti"
+                    },
+                    "mimeType": "image/jpeg",
+                    "size": 625290
+                  }
+                }
+              ]
+            },
+            "langs": [
+              "en"
+            ],
+            "text": "this woman told her all male household that they were in charge of christmas this year since her efforts had gone unappreciated and well..."
+          },
+          "labels": [],
+          "likeCount": 1031,
+          "replyCount": 74,
+          "repostCount": 139,
+          "quoteCount": 158,
+          "indexedAt": "2026-12-25T14:56:30.415Z",
+          "embeds": [
+            {
+              "images": [
+                {
+                  "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u7jfs76umutldb6mlqyobpdh/bafkreiff4fipxyq4uqgigampq23llgmjxjiljhqcyia3ol6hh5okyrojia",
+                  "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:u7jfs76umutldb6mlqyobpdh/bafkreiff4fipxyq4uqgigampq23llgmjxjiljhqcyia3ol6hh5okyrojia",
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1739,
+                    "width": 1080
+                  }
+                },
+                {
+                  "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:u7jfs76umutldb6mlqyobpdh/bafkreiaqzoqovopcfgad5nohssezdchvlxsb2ln4xdjxr3qtdj2qo4sxti",
+                  "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:u7jfs76umutldb6mlqyobpdh/bafkreiaqzoqovopcfgad5nohssezdchvlxsb2ln4xdjxr3qtdj2qo4sxti",
+                  "alt": "",
+                  "aspectRatio": {
+                    "height": 1721,
+                    "width": 1080
+                  }
+                }
+              ],
+              "$type": "app.bsky.embed.images#view"
+            }
+          ],
+          "$type": "app.bsky.embed.record#viewRecord"
+        },
+        "$type": "app.bsky.embed.record#view"
+      },
+      "bookmarkCount": 6,
+      "replyCount": 7,
+      "repostCount": 11,
+      "likeCount": 138,
+      "quoteCount": 0,
+      "indexedAt": "2026-12-26T22:19:13.120Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 8
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5lkuvmdyk26",
       "cid": "bafyreica4xmkto7zf32jeqar24mdx7b4inw22mkmh6ksuitkc2oeuctrsi",
       "author": {
