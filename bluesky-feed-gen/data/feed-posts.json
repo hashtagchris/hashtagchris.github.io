@@ -1,6 +1,83 @@
 [
   {
     "post": {
+      "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5oqj2np7k27",
+      "cid": "bafyreifo62lzbak3slzhonqv3zeap5xd6o5hna5xhsm3qcscn2ppokkfge",
+      "author": {
+        "did": "did:plc:w6adnkpcgqb67lqi5nxcy7l5",
+        "handle": "solomonrmissouri.com",
+        "displayName": "Solomon",
+        "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreieqzb4fhxwn5qgznuvsn5qi3vjou5hsazvudhtjaixcvfzocbectu",
+        "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreihnhvjao5ppgecosfx4oslcuyy4xsnfjutn4wbfj6csjlns3vn4j4",
+        "associated": {
+          "chat": {
+            "allowIncoming": "none"
+          },
+          "activitySubscription": {
+            "allowSubscriptions": "followers"
+          }
+        },
+        "viewer": {
+          "muted": false,
+          "mutedOnlyReposts": false,
+          "mutedOnlyQuoteposts": false,
+          "blockedBy": false,
+          "following": "at://did:plc:kqsvgvu3hemvqythx43xn4sk/app.bsky.graph.follow/3lfdzqsnell2c"
+        },
+        "labels": [],
+        "createdAt": "2023-04-23T21:41:12.949Z"
+      },
+      "record": {
+        "$type": "app.bsky.feed.post",
+        "createdAt": "2026-12-27T23:07:12.460Z",
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "description": "ALT: Leonardo DiCaprio Points: 'Yes, That's It!'",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreigaj3sj2vh3zqboddur6ytr4cdux72itnmqdcd7uwzcntbg2v3gsm"
+              },
+              "mimeType": "image/jpeg",
+              "size": 100991
+            },
+            "title": "Leonardo DiCaprio Points: 'Yes, That's It!'",
+            "uri": "https://static.klipy.com/ii/d6b0ce929193df3c242ac34b5654d2ce/a2/71/44oRsJMt.gif?hh=498&ww=498&mp4=MPDPsFv88bj3GUvAfi&webm=1LYnFOCQflOMRRt"
+          }
+        },
+        "langs": [
+          "en"
+        ],
+        "text": "Me every time i see random hoodoo in my family house"
+      },
+      "embed": {
+        "external": {
+          "uri": "https://static.klipy.com/ii/d6b0ce929193df3c242ac34b5654d2ce/a2/71/44oRsJMt.gif?hh=498&ww=498&mp4=MPDPsFv88bj3GUvAfi&webm=1LYnFOCQflOMRRt",
+          "title": "Leonardo DiCaprio Points: 'Yes, That's It!'",
+          "description": "ALT: Leonardo DiCaprio Points: 'Yes, That's It!'",
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:w6adnkpcgqb67lqi5nxcy7l5/bafkreigaj3sj2vh3zqboddur6ytr4cdux72itnmqdcd7uwzcntbg2v3gsm"
+        },
+        "$type": "app.bsky.embed.external#view"
+      },
+      "bookmarkCount": 1,
+      "replyCount": 6,
+      "repostCount": 4,
+      "likeCount": 88,
+      "quoteCount": 1,
+      "indexedAt": "2026-12-27T23:07:13.516Z",
+      "viewer": {
+        "bookmarked": false,
+        "threadMuted": false,
+        "embeddingDisabled": false
+      },
+      "labels": []
+    },
+    "opThreadPostIndex": 1,
+    "opThreadPostCount": 5
+  },
+  {
+    "post": {
       "uri": "at://did:plc:w6adnkpcgqb67lqi5nxcy7l5/app.bsky.feed.post/3n5mjmglyss2k",
       "cid": "bafyreifsjtkz7yhxtff5xpesipztmnbeklag25vdohtmaakyi4ys35guj4",
       "author": {
